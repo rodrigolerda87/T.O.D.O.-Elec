@@ -1,5 +1,5 @@
 {
-  "verificadoEn": "2026-12-24T19:22:56.751Z",
+  "verificadoEn": "2026-12-25T19:10:42.314Z",
   "fuente": "https://aaieric.org.ar/costos-mano-de-obra",
   "periodoDetectado": "Julio 2026",
   "precios": {
@@ -105,5 +105,5 @@
     "aplique-simple"
   ],
   "huboError": true,
-  "mensajeError": "HTTP 403 al pedir https://aaieric.org.ar/costos-mano-de-obra"
+  "mensajeError": "Promise.withResolvers is not a function"
 }
